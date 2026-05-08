@@ -1,0 +1,8 @@
+.menu li a {
+    transition: transform 3s ease;;
+}
+
+
+.menu li a:hover {
+    transform: scale(1.1);
+}
